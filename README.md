@@ -58,6 +58,7 @@ Bake a look into the photo at capture.
 
 - [Blackmagic Camera](https://apps.apple.com/us/app/blackmagic-camera/id6449580241) - See [above](#manual-and-pro-cameras).
 - [Kino](https://apps.apple.com/us/app/kino-pro-video-camera/id6472380172) - Cinematic video camera with built-in grades, from the makers of Halide.
+- [YapCam](https://apps.apple.com/app/id6809358324) - Video camera with a teleprompter right under the front lens that scrolls as you speak, for talking-to-camera clips.
 
 ## Editing apps
 
