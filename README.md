@@ -51,6 +51,7 @@ For control over focus, exposure, RAW and lenses.
 
 Bake a look into the photo at capture.
 
+- [Cambler](https://apps.apple.com/app/id6802260520) - Point-and-shoot that bakes classic CCD digicam and 35mm film camera looks into photos at capture, available as a free download with a 7-day trial and optional Pro plan.
 - [mood.camera](https://apps.apple.com/us/app/mood-camera/id6472954208) - Point-and-shoot that applies a film look to every photo.
 - [Spectre Camera](https://apps.apple.com/us/app/spectre-camera/id1450074595) - Computational long exposures: smooth water, light trails, empty crowds.
 
